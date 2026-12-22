@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поддержка магазина</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Поддержка магазина</h1>
+      <button id="logout" class="btn btn--ghost" type="button" hidden>Выйти</button>
+    </header>
+    <form id="auth" class="auth" novalidate hidden>
+      <label>Логин <input name="username" autocomplete="username" maxlength="64"></label>
+      <label>Пароль <input name="password" type="password" autocomplete="current-password" maxlength="64"></label>
+      <button class="btn" value="login">Войти</button>
+      <button class="btn btn--ghost" value="register">Зарегистрироваться</button>
+    </form>
+    <section id="chat" class="chat" hidden>
+      <div id="messages" class="chat__messages" aria-live="polite"></div>
+      <form id="send" class="chat__form">
+        <input id="text" placeholder="Ваш вопрос…" maxlength="500" autocomplete="off" aria-label="Сообщение">
+        <button class="btn">Отправить</button>
+        <button id="clear" class="btn btn--ghost" type="button">Очистить чат</button>
+      </form>
+    </section>
+    <p id="error" class="error" role="alert"></p>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
